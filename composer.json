@@ -1,0 +1,21 @@
+{
+    "name": "vukovicpredrag/course-brochure-download-template",
+    "description": "Form-driven lead capture: brochure request form, PDF asset download and a thank-you email",
+    "type": "mautic-resource",
+    "license": "GPL-3.0-or-later",
+    "keywords": ["form", "asset", "pdf", "lead-generation", "download"],
+    "authors": [
+        {
+            "name": "Predrag Vukovic"
+        }
+    ],
+    "require": {
+        "mautic/core-lib": "^5.0 || ^6.0 || ^7.0"
+    },
+    "extra": {
+        "display_name": "Course Brochure Download",
+        "detailed_description": "A complete form-to-asset lead capture flow for education providers. Prospects fill in the Brochure Request form (with a custom Organization Type contact field), the PDF brochure download starts automatically via a form action, and contacts who download it receive a thank-you email with enrollment next steps. Bundles a form, form fields, a form action, a custom lead field, a PDF asset and the campaign flow.",
+        "expected_outcomes": "Capture qualified leads through a brochure request form and follow up automatically after the download.",
+        "industry": ["Education", "Non-profit"]
+    }
+}

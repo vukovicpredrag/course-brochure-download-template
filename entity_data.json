@@ -1,0 +1,441 @@
+[
+    {
+        "campaign": [
+            {
+                "id": 1,
+                "name": "Course Brochure Download",
+                "description": "<p>Form-driven lead capture: prospects request a course brochure, download the PDF and receive a thank-you email.</p>",
+                "is_published": false,
+                "canvas_settings": {
+                    "nodes": [
+                        {
+                            "id": 1,
+                            "positionX": "300",
+                            "positionY": "180"
+                        },
+                        {
+                            "id": 2,
+                            "positionX": "300",
+                            "positionY": "340"
+                        },
+                        {
+                            "id": "forms",
+                            "positionX": "300",
+                            "positionY": "39"
+                        }
+                    ],
+                    "connections": [
+                        {
+                            "sourceId": "forms",
+                            "targetId": 1,
+                            "anchors": {
+                                "source": "leadsource",
+                                "target": "top"
+                            }
+                        },
+                        {
+                            "sourceId": 1,
+                            "targetId": 2,
+                            "anchors": {
+                                "source": "yes",
+                                "target": "top"
+                            }
+                        }
+                    ]
+                },
+                "uuid": "77a58dcf-68a2-44e7-ba70-f4ae85b1a622"
+            }
+        ],
+        "campaign_event": [
+            {
+                "id": 1,
+                "campaign_id": 1,
+                "name": "Downloads course brochure",
+                "description": "",
+                "type": "asset.download",
+                "event_type": "decision",
+                "event_order": 1,
+                "properties": {
+                    "id": 1,
+                    "name": "Downloads course brochure",
+                    "description": "",
+                    "type": "asset.download",
+                    "eventType": "decision",
+                    "order": 1,
+                    "properties": {
+                        "assets": [
+                            1
+                        ]
+                    },
+                    "triggerDate": null,
+                    "triggerInterval": "1",
+                    "triggerIntervalUnit": "d",
+                    "triggerHour": "",
+                    "triggerRestrictedStartHour": "",
+                    "triggerRestrictedStopHour": "",
+                    "triggerRestrictedDaysOfWeek": [],
+                    "triggerWindow": "0",
+                    "triggerMode": "",
+                    "decisionPath": null,
+                    "channel": "asset",
+                    "channelId": 1,
+                    "uuid": "cf5c4476-e743-4ecb-8ee5-596a48cefa56",
+                    "anchor": "leadsource",
+                    "anchorEventType": "source",
+                    "canvasSettings": {
+                        "droppedX": "300",
+                        "droppedY": "180"
+                    },
+                    "assets": [
+                        1
+                    ]
+                },
+                "trigger_interval": 0,
+                "trigger_interval_unit": null,
+                "trigger_mode": "",
+                "trigger_date": null,
+                "trigger_hour": null,
+                "triggerRestrictedStartHour": null,
+                "triggerRestrictedStopHour": null,
+                "triggerRestrictedDaysOfWeek": [],
+                "triggerWindow": null,
+                "decisionPath": "",
+                "channel": "asset",
+                "channel_id": 1,
+                "parent_id": null,
+                "uuid": "cf5c4476-e743-4ecb-8ee5-596a48cefa56"
+            },
+            {
+                "id": 2,
+                "campaign_id": 1,
+                "name": "Send thank-you email",
+                "description": "",
+                "type": "email.send",
+                "event_type": "action",
+                "event_order": 2,
+                "properties": {
+                    "id": 2,
+                    "name": "Send thank-you email",
+                    "description": "",
+                    "type": "email.send",
+                    "eventType": "action",
+                    "order": 2,
+                    "properties": {
+                        "email": 1,
+                        "email_type": "transactional",
+                        "priority": "2",
+                        "attempts": "3"
+                    },
+                    "triggerDate": null,
+                    "triggerInterval": "1",
+                    "triggerIntervalUnit": "d",
+                    "triggerHour": "",
+                    "triggerRestrictedStartHour": "",
+                    "triggerRestrictedStopHour": "",
+                    "triggerRestrictedDaysOfWeek": [],
+                    "triggerWindow": "0",
+                    "triggerMode": "immediate",
+                    "decisionPath": "yes",
+                    "channel": "email",
+                    "channelId": 1,
+                    "uuid": "36f4dcb9-9768-4a57-a83b-06f8ba45b30a",
+                    "anchor": "yes",
+                    "anchorEventType": "decision",
+                    "canvasSettings": {
+                        "droppedX": "300",
+                        "droppedY": "340"
+                    },
+                    "email": 1,
+                    "email_type": "transactional",
+                    "priority": "2",
+                    "attempts": "3"
+                },
+                "trigger_interval": 0,
+                "trigger_interval_unit": null,
+                "trigger_mode": "immediate",
+                "trigger_date": null,
+                "trigger_hour": null,
+                "triggerRestrictedStartHour": null,
+                "triggerRestrictedStopHour": null,
+                "triggerRestrictedDaysOfWeek": [],
+                "triggerWindow": null,
+                "decisionPath": "yes",
+                "channel": "email",
+                "channel_id": 1,
+                "parent_id": 1,
+                "uuid": "36f4dcb9-9768-4a57-a83b-06f8ba45b30a"
+            }
+        ],
+        "email": [
+            {
+                "id": 1,
+                "translation_parent_id": null,
+                "variant_parent_id": null,
+                "unsubscribeform_id": null,
+                "preference_center_id": null,
+                "is_published": true,
+                "name": "Brochure Thank You Email",
+                "description": null,
+                "subject": "Your course brochure - and what to do next",
+                "preheader_text": "Thanks for your interest in our courses",
+                "from_name": null,
+                "use_owner_as_mailer": false,
+                "template": "blank",
+                "content": [],
+                "utm_tags": {
+                    "utmSource": "mautic",
+                    "utmMedium": "email",
+                    "utmCampaign": "course-brochure",
+                    "utmContent": null
+                },
+                "plain_text": "Thanks for downloading our course brochure. Enrollment for the next term is now open.",
+                "custom_html": "<!doctype html>\n<html lang=\"en\" dir=\"auto\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\">\n<head><title></title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style type=\"text/css\">#outlook a{padding:0;}body{margin:0;padding:0;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;}table,td{border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;}img{border:0;height:auto;line-height:100%;outline:none;text-decoration:none;-ms-interpolation-mode:bicubic;}p{display:block;margin:13px 0;}</style><!--[if mso]><noscript><xml><o:OfficeDocumentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml></noscript><![endif]--><link href=\"https://fonts.googleapis.com/css?family=Open+Sans:300,400,500,700\" rel=\"stylesheet\" type=\"text/css\"><link href=\"https://fonts.googleapis.com/css?family=Ubuntu:300,400,500,700\" rel=\"stylesheet\" type=\"text/css\"><style type=\"text/css\">@media only screen and (min-width:480px){.mj-column-px-550{width:550px!important;max-width:550px;}}</style></head>\n<body style=\"word-spacing:normal;\"><div style=\"background:#f2f4f6;\" lang=\"en\" dir=\"auto\"><div style=\"background:#ffffff;background-color:#ffffff;margin:0px auto;max-width:600px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#ffffff;background-color:#ffffff;width:100%;\"><tbody><tr><td style=\"direction:ltr;font-size:0px;padding:20px 0;text-align:center;\"><div class=\"mj-column-px-550 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\"><tbody><tr><td style=\"font-size:0px;word-break:break-word;\"><div style=\"height:20px;line-height:20px;\">&#8202;</div></td></tr><tr><td align=\"left\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\"><div style=\"font-family:Ubuntu, Helvetica, Arial, sans-serif;font-size:26px;font-weight:700;line-height:1.2;text-align:left;color:#222222;\"><p style=\"margin:0;\">Thanks for downloading the brochure!</p></div></td></tr><tr><td align=\"left\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\"><div style=\"font-family:Ubuntu, Helvetica, Arial, sans-serif;font-size:15px;line-height:1.6;text-align:left;color:#555555;\"><p style=\"margin:0;\">We hope it answers your questions about our courses. Enrollment for the next term is now open.</p></div></td></tr><tr><td align=\"left\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\"><div style=\"font-family:Ubuntu, Helvetica, Arial, sans-serif;font-size:15px;line-height:1.6;text-align:left;color:#555555;\"><p style=\"margin:0;\">Your next steps: review the curriculum, book a call with an advisor, and reserve your seat.</p></div></td></tr><tr><td align=\"left\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\"><div style=\"font-family:Ubuntu, Helvetica, Arial, sans-serif;font-size:15px;line-height:1.6;text-align:left;color:#555555;\"><p style=\"margin:0;\">We're here if you need anything.</p></div></td></tr><tr><td align=\"left\" style=\"font-size:0px;padding:15px 25px;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\"><tr><td align=\"center\" bgcolor=\"#2c7a4b\" role=\"presentation\" style=\"border-radius:4px;cursor:auto;background:#2c7a4b;\" valign=\"middle\"><a href=\"https://example.com/book\" target=\"_blank\" style=\"display:inline-block;background:#2c7a4b;color:#ffffff;font-family:Ubuntu, Helvetica, Arial, sans-serif;font-size:15px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:14px 30px;border-radius:4px;\">Book an advisor call</a></td></tr></table></td></tr><tr><td style=\"font-size:0px;word-break:break-word;\"><div style=\"height:20px;line-height:20px;\">&#8202;</div></td></tr><tr><td align=\"left\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\"><div style=\"font-family:Ubuntu, Helvetica, Arial, sans-serif;font-size:11px;line-height:1.4;text-align:left;color:#9b9b9b;\"><p style=\"margin:0;\">{unsubscribe_text} | {webview_text}</p></div></td></tr><tr><td style=\"font-size:0px;word-break:break-word;\"><div style=\"height:20px;line-height:20px;\">&#8202;</div></td></tr></tbody></table></div></td></tr></tbody></table></div></div></body></html>",
+                "email_type": "template",
+                "publish_up": null,
+                "publish_down": null,
+                "revision": 1,
+                "lang": "en",
+                "variant_settings": [],
+                "variant_start_date": null,
+                "dynamic_content": [
+                    {
+                        "tokenName": "Dynamic Content 1",
+                        "content": "Default Dynamic Content",
+                        "filters": [
+                            {
+                                "content": null,
+                                "filters": []
+                            }
+                        ]
+                    }
+                ],
+                "headers": [],
+                "public_preview": false,
+                "uuid": "3a3f497a-5440-4c3c-a52b-95f7fbf90617"
+            }
+        ],
+        "page": [],
+        "asset": [
+            {
+                "id": 1,
+                "is_published": true,
+                "title": "Course Brochure",
+                "description": "Downloadable PDF brochure with the full course catalog",
+                "alias": "course-brochure",
+                "storage_location": "local",
+                "path": "course-brochure.pdf",
+                "remote_path": null,
+                "original_file_name": "course-brochure.pdf",
+                "lang": "en",
+                "publish_up": null,
+                "publish_down": null,
+                "extension": "pdf",
+                "mime": "application/pdf",
+                "size": 493,
+                "disallow": false,
+                "uuid": "f75520a0-3635-436a-a367-d028ef620567"
+            }
+        ],
+        "lists": [],
+        "forms": [
+            {
+                "id": 1,
+                "name": "Brochure Request Form",
+                "is_published": true,
+                "description": "Lead capture form for the course brochure",
+                "alias": "brochurerequest",
+                "lang": "en",
+                "cached_html": "",
+                "post_action": "message",
+                "template": null,
+                "form_type": "campaign",
+                "render_style": true,
+                "post_action_property": "Thank you! Your brochure download will start shortly.",
+                "form_attr": null,
+                "uuid": "338878a4-d060-4131-b1eb-c51677f3fa7d"
+            }
+        ],
+        "form_field": [
+            {
+                "id": 1,
+                "uuid": "9644fec6-4181-41de-b98a-4469c3626c7f",
+                "label": "Email address",
+                "show_label": true,
+                "alias": "email",
+                "type": "email",
+                "is_custom": false,
+                "custom_parameters": [],
+                "default_value": null,
+                "is_required": true,
+                "validation_message": "Please enter a valid email address",
+                "help_message": null,
+                "field_order": 1,
+                "properties": {
+                    "placeholder": "you@school.org"
+                },
+                "validation": [],
+                "parent_id": null,
+                "conditions": [],
+                "label_attr": null,
+                "input_attr": null,
+                "container_attr": null,
+                "save_result": true,
+                "is_auto_fill": true,
+                "show_when_value_exists": true,
+                "show_after_x_submissions": null,
+                "mapped_object": "contact",
+                "mapped_field": "email",
+                "form": 1
+            },
+            {
+                "id": 2,
+                "uuid": "296f2fcd-af21-4026-abc7-b346f43e5d8f",
+                "label": "Organization type",
+                "show_label": true,
+                "alias": "organization_type",
+                "type": "text",
+                "is_custom": false,
+                "custom_parameters": [],
+                "default_value": null,
+                "is_required": false,
+                "validation_message": null,
+                "help_message": "School, university, company...",
+                "field_order": 2,
+                "properties": {
+                    "placeholder": null
+                },
+                "validation": [],
+                "parent_id": null,
+                "conditions": [],
+                "label_attr": null,
+                "input_attr": null,
+                "container_attr": null,
+                "save_result": true,
+                "is_auto_fill": false,
+                "show_when_value_exists": true,
+                "show_after_x_submissions": null,
+                "mapped_object": "contact",
+                "mapped_field": "organization_type",
+                "form": 1
+            },
+            {
+                "id": 3,
+                "uuid": "6a654632-92ac-46a8-a03a-a599100f1da4",
+                "label": "Get the brochure",
+                "show_label": true,
+                "alias": "submit",
+                "type": "button",
+                "is_custom": false,
+                "custom_parameters": [],
+                "default_value": null,
+                "is_required": false,
+                "validation_message": null,
+                "help_message": null,
+                "field_order": 3,
+                "properties": [],
+                "validation": [],
+                "parent_id": null,
+                "conditions": [],
+                "label_attr": null,
+                "input_attr": "class=\"btn btn-default\"",
+                "container_attr": null,
+                "save_result": true,
+                "is_auto_fill": false,
+                "show_when_value_exists": null,
+                "show_after_x_submissions": null,
+                "mapped_object": null,
+                "mapped_field": null,
+                "form": 1
+            }
+        ],
+        "lead_field": [
+            {
+                "id": 1,
+                "is_published": true,
+                "label": "Organization type",
+                "alias": "organization_type",
+                "type": "text",
+                "field_group": "core",
+                "default_value": null,
+                "is_required": false,
+                "is_fixed": false,
+                "is_visible": true,
+                "is_short_visible": false,
+                "is_listable": true,
+                "is_publicly_updatable": false,
+                "is_unique_identifier": false,
+                "char_length_limit": 64,
+                "field_order": null,
+                "object": "lead",
+                "properties": [],
+                "column_is_not_created": false,
+                "original_is_published_value": false,
+                "uuid": "2a97b4c4-bb43-4c1b-bb27-7896121a6e61"
+            }
+        ],
+        "form_action": [
+            {
+                "id": 1,
+                "uuid": "7286a0a3-4675-4fe9-a9fb-b4f7c697f04e",
+                "name": "Send brochure download",
+                "description": "Starts the brochure download after form submit",
+                "type": "asset.download",
+                "action_order": 1,
+                "properties": {
+                    "asset": 1,
+                    "category": "new"
+                },
+                "form": 1
+            }
+        ],
+        "dependencies": [
+            {
+                "campaign_event": [
+                    {
+                        "campaign": 1,
+                        "campaign_event": 1,
+                        "asset": 1
+                    },
+                    {
+                        "campaign": 1,
+                        "campaign_event": 2,
+                        "email": 1
+                    }
+                ],
+                "lists": [],
+                "forms": [
+                    {
+                        "forms": 1,
+                        "form_field": 1
+                    },
+                    {
+                        "forms": 1,
+                        "form_field": 2
+                    },
+                    {
+                        "form_field": 2,
+                        "lead_field": 1
+                    },
+                    {
+                        "forms": 1,
+                        "form_field": 3
+                    },
+                    {
+                        "forms": 1,
+                        "form_action": 1
+                    },
+                    {
+                        "campaign": 1,
+                        "forms": 1
+                    }
+                ],
+                "form_action": [
+                    {
+                        "form_action": 1,
+                        "asset": 1
+                    }
+                ]
+            }
+        ]
+    }
+]
